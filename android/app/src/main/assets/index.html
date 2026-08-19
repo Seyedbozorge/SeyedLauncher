@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width,
+          initial-scale=1.0,
+          maximum-scale=1.0,
+          user-scalable=no,
+          viewport-fit=cover">
+
+    <meta name="theme-color" content="#0B1220">
+
+    <title>SEYED ROLEPLAY</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =====================================================
+     SVG ICONS
+===================================================== -->
+
+<svg style="display:none">
+
+    <symbol id="i-home" viewBox="0 0 24 24">
+        <path d="M3 10.8 12 3l9 7.8v9.2a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"
+              fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-cart" viewBox="0 0 24 24">
+        <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 1.9-1.4L21 8H6"
+              fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="9" cy="20" r="1.2" fill="currentColor"/>
+        <circle cx="18" cy="20" r="1.2" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="i-settings" viewBox="0 0 24 24">
+        <path d="M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4Z"
+              fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <path d="m19.4 15 .1.1a1.8 1.8 0 0 1-2.5 2.5l-.1-.1a1.8 1.8 0 0 0-3.1 1.3v.2a1.8 1.8 0 0 1-3.6 0v-.2a1.8 1.8 0 0 0-3.1-1.3l-.1.1a1.8 1.8 0 0 1-2.5-2.5l.1-.1a1.8 1.8 0 0 0-1.3-3.1h-.2a1.8 1.8 0 0 1 0-3.6h.2a1.8 1.8 0 0 0 1.3-3.1l-.1-.1A1.8 1.8 0 0 1 7 2.6l.1.1a1.8 1.8 0 0 0 3.1-1.3v-.2a1.8 1.8 0 0 1 3.6 0v.2a1.8 1.8 0 0 0 3.1 1.3l.1-.1a1.8 1.8 0 0 1 2.5 2.5l-.1.1a1.8 1.8 0 0 0 1.3 3.1h.2a1.8 1.8 0 0 1 0 3.6h-.2a1.8 1.8 0 0 0-1.3 3.1Z"
+              fill="none" stroke="currentColor" stroke-width="1.3"/>
+    </symbol>
+
+    <symbol id="i-globe" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9S14.5 18.5 12 21M12 3C9.5 5.5 8.5 8.5 8.5 12s1 6.5 3.5 9"
+              fill="none" stroke="currentColor" stroke-width="1.5"/>
+    </symbol>
+
+    <symbol id="i-rules" viewBox="0 0 24 24">
+        <path d="M6 3h9l4 4v14H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"
+              fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <path d="M14 3v5h5M8 12h8M8 16h6"
+              fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-support" viewBox="0 0 24 24">
+        <path d="M4 12a8 8 0 0 1 16 0v4a2 2 0 0 1-2 2h-2v-6h4M4 12v6h3v-6H4Z"
+              fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linejoin="round"/>
+        <path d="M8 20h5"
+              fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-info" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <path d="M12 11v5M12 8h.01"
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-car" viewBox="0 0 24 24">
+        <path d="m5 16 1.5-6h11L19 16M4 16h16v3H4z"
+              fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linejoin="round"/>
+        <path d="M7 10 9 6h6l2 4M7 19v1M17 19v1"
+              fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round"/>
+        <circle cx="7" cy="16" r="1" fill="currentColor"/>
+        <circle cx="17" cy="16" r="1" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="i-motorcycle" viewBox="0 0 24 24">
+        <circle cx="6" cy="17" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <circle cx="18" cy="17" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M6 17h5l3-6h3M11 17l-3-5h4l3 3M15 11h3l1 2"
+              fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <path d="M5 21a7 7 0 0 1 14 0"
+              fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-crown" viewBox="0 0 24 24">
+        <path d="m4 7 4 4 4-6 4 6 4-4-2 11H6L4 7Z"
+              fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linejoin="round"/>
+        <path d="M6 21h12"
+              fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-coin" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8" fill="none"
+                stroke="currentColor" stroke-width="1.7"/>
+        <path d="M14 8.5c-.7-.5-1.4-.8-2.3-.8-1.5 0-2.5.8-2.5 1.9 0 2.7 5.2 1.3 5.2 4 0 1.1-1 1.9-2.6 1.9-.9 0-1.8-.3-2.5-.9M12 6v12"
+              fill="none" stroke="currentColor" stroke-width="1.4"
+              stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-home2" viewBox="0 0 24 24">
+        <path d="m3 11 9-7 9 7v9H3z"
+              fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linejoin="round"/>
+        <path d="M9 20v-5h6v5"
+              fill="none" stroke="currentColor" stroke-width="1.6"/>
+    </symbol>
+
+    <symbol id="i-briefcase" viewBox="0 0 24 24">
+        <rect x="3" y="7" width="18" height="13" rx="2"
+              fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"
+              fill="none" stroke="currentColor" stroke-width="1.6"/>
+    </symbol>
+
+    <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5 12 4 4L19 6"
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 5v14M5 12h14"
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-minus" viewBox="0 0 24 24">
+        <path d="M5 12h14"
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M9 5l7 7-7 7"
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M18 6 6 18"
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="i-telegram" viewBox="0 0 24 24">
+        <path d="M21 4 3.8 10.6c-.9.35-.88.84-.16 1.07l4.4 1.37 1.7 5.2c.2.57.1.8.7.8.47 0 .67-.21.92-.46l2.14-2.08 4.45 3.28c.82.45 1.4.22 1.6-.76L22 5.12C22.3 3.9 21.72 3.45 21 4Z"
+              fill="none" stroke="currentColor" stroke-width="1.4"
+              stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-whatsapp" viewBox="0 0 24 24">
+        <path d="M20 4a9 9 0 0 0-14 11L4 20l5-2a9 9 0 0 0 11-14Z"
+              fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M8 8c.3 3 2.8 5.7 5.8 6 .5 0 1-.4 1.2-.8l.4-.8-2-1-.7.8c-1.2-.5-2-1.2-2.6-2.3l.7-.7-1-2H9c-.5 0-1 .3-1 1Z"
+              fill="none" stroke="currentColor" stroke-width="1.3"
+              stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="i-chat" viewBox="0 0 24 24">
+        <path d="M5 5h14v11H9l-4 4V5Z"
+              fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linejoin="round"/>
+        <path d="M8 9h8M8 12h5"
+              fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round"/>
+    </symbol>
+
+</svg>
+
+
+<!-- =====================================================
+     LOADING
+===================================================== -->
+
+<div id="loadingScreen" class="loading-screen">
+
+    <video id="loadingVideo"
+           autoplay
+           muted
+           playsinline
+           webkit-playsinline
+           preload="auto"
+           disablepictureinpicture>
+
+        <source src="assets/loading.mp4" type="video/mp4">
+
+    </video>
+
+</div>
+
+
+<!-- =====================================================
+     APP
+===================================================== -->
+
+<main id="app">
+
+    <div class="background"></div>
+    <div class="background-overlay"></div>
+
+    <div class="ambient green-light"></div>
+    <div class="ambient red-light"></div>
+
+
+    <!-- TOP BAR -->
+
+    <header class="topbar">
+
+        <div class="mini-brand">
+            <span class="flag"></span>
+            <b>SRP</b>
+        </div>
+
+        <div class="top-actions">
+
+            <button class="icon-button"
+                    id="cartButton"
+                    aria-label="سبد خرید">
+
+                <svg>
+                    <use href="#i-cart"></use>
+                </svg>
+
+                <span id="cartCount" class="badge">0</span>
+
+            </button>
+
+            <button class="icon-button"
+                    data-open="settings"
+                    aria-label="تنظیمات">
+
+                <svg>
+                    <use href="#i-settings"></use>
+                </svg>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =================================================
+         HOME
+    ================================================= -->
+
+    <section id="home" class="page active">
+
+        <div class="home-content">
+
+            <div class="logo-box">
+
+                <div class="logo-glow"></div>
+
+                <img src="assets/logo.png"
+                     class="logo"
+                     alt="Seyed RolePlay">
+
+            </div>
+
+            <div class="flag-line">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <h1 class="brand-title">
+                SEYED ROLEPLAY
+            </h1>
+
+            <p class="slogan">
+                شهر تو، داستان تو
+            </p>
+
+
+            <div class="server-card">
+
+                <div class="server-top">
+
+                    <div class="online">
+                        <i></i>
+                        SERVER ONLINE
+                    </div>
+
+                    <b>SRP</b>
+
+                </div>
+
+                <h2>SEYED ROLEPLAY</h2>
+
+                <div class="stats">
+
+                    <div>
+                        <strong>24</strong>
+                        <small>بازیکن</small>
+                    </div>
+
+                    <div>
+                        <strong>42</strong>
+                        <small>Ping</small>
+                    </div>
+
+                    <div>
+                        <strong>1.0</strong>
+                        <small>نسخه</small>
+                    </div>
+
+                </div>
+
+                <div class="ip-row">
+
+                    <code>65.108.36.172:19121</code>
+
+                    <button id="copyIP" class="small-icon-button">
+                        <svg>
+                            <use href="#i-check"></use>
+                        </svg>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <button id="playButton" class="play">
+
+                <span class="play-icon">
+                    <svg>
+                        <use href="#i-arrow"></use>
+                    </svg>
+                </span>
+
+                <span class="play-info">
+
+                    <strong>ورود به سرور</strong>
+                    <small>PLAY NOW</small>
+
+                </span>
+
+                <span class="arrow">
+                    <svg>
+                        <use href="#i-arrow"></use>
+                    </svg>
+                </span>
+
+                <span class="shine"></span>
+
+            </button>
+
+
+            <button class="store home-store"
+                    data-open="store">
+
+                <span class="store-icon">
+
+                    <svg>
+                        <use href="#i-cart"></use>
+                    </svg>
+
+                </span>
+
+                <span>
+
+                    <strong>فروشگاه SRP</strong>
+
+                    <small>
+                        خودرو • اسکین • اشتراک • آیتم
+                    </small>
+
+                </span>
+
+                <b>
+                    <svg>
+                        <use href="#i-arrow"></use>
+                    </svg>
+                </b>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         STORE
+    ================================================= -->
+
+    <section id="store" class="page inner-page">
+
+        <div class="page-head">
+
+            <span>SRP MARKET</span>
+
+            <h1>فروشگاه</h1>
+
+            <p>
+                دنیای ویژه Seyed RolePlay
+            </p>
+
+        </div>
+
+
+        <!-- STORE CATEGORY -->
+
+        <div class="store-tabs">
+
+            <button class="store-tab active"
+                    data-filter="all">
+                همه محصولات
+            </button>
+
+            <button class="store-tab"
+                    data-filter="vehicles">
+                خودروها
+            </button>
+
+            <button class="store-tab"
+                    data-filter="skins">
+                اسکین
+            </button>
+
+            <button class="store-tab"
+                    data-filter="subscriptions">
+                اشتراک‌ها
+            </button>
+
+            <button class="store-tab"
+                    data-filter="items">
+                آیتم‌ها
+            </button>
+
+        </div>
+
+
+        <!-- SUB CATEGORIES -->
+
+        <div id="subCategories"
+             class="sub-categories"></div>
+
+
+        <!-- PRODUCT COUNT -->
+
+        <div class="store-toolbar">
+
+            <span id="productCount">
+                0 محصول
+            </span>
+
+            <button id="clearFilter"
+                    class="clear-filter">
+                نمایش همه
+            </button>
+
+        </div>
+
+
+        <!-- PRODUCTS -->
+
+        <div id="products"
+             class="products">
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         PRODUCT DETAIL
+    ================================================= -->
+
+    <section id="productDetail"
+             class="page inner-page detail-page">
+
+        <button class="back-button"
+                data-back="store">
+
+            <svg>
+                <use href="#i-arrow"></use>
+            </svg>
+
+            بازگشت
+
+        </button>
+
+        <div id="productDetailContent"></div>
+
+    </section>
+
+
+    <!-- =================================================
+         CART
+    ================================================= -->
+
+    <section id="cart"
+             class="page inner-page">
+
+        <div class="page-head">
+
+            <span>SRP CART</span>
+
+            <h1>سبد خرید</h1>
+
+            <p>
+                محصولات انتخاب‌شده شما
+            </p>
+
+        </div>
+
+        <div id="cartContent"></div>
+
+    </section>
+
+
+    <!-- =================================================
+         WEBSITE
+    ================================================= -->
+
+    <section id="website"
+             class="page inner-page">
+
+        <div class="page-head">
+
+            <span>OFFICIAL</span>
+
+            <h1>وب‌سایت</h1>
+
+            <p>
+                مرکز رسمی Seyed RolePlay
+            </p>
+
+        </div>
+
+        <div class="info-list">
+
+            <button class="info-card"
+                    data-action="website">
+
+                <i>
+                    <svg>
+                        <use href="#i-globe"></use>
+                    </svg>
+                </i>
+
+                <span>
+                    <strong>سایت رسمی</strong>
+                    <small>
+                        مرکز رسمی اخبار و خدمات SRP
+                    </small>
+                </span>
+
+                <b>
+                    <svg>
+                        <use href="#i-arrow"></use>
+                    </svg>
+                </b>
+
+            </button>
+
+
+            <button class="info-card"
+                    data-open="rules">
+
+                <i>
+                    <svg>
+                        <use href="#i-rules"></use>
+                    </svg>
+                </i>
+
+                <span>
+                    <strong>قوانین سرور</strong>
+                    <small>
+                        قوانین و مقررات رول‌پلی
+                    </small>
+                </span>
+
+                <b>
+                    <svg>
+                        <use href="#i-arrow"></use>
+                    </svg>
+                </b>
+
+            </button>
+
+
+            <button class="info-card"
+                    data-open="support">
+
+                <i>
+                    <svg>
+                        <use href="#i-support"></use>
+                    </svg>
+                </i>
+
+                <span>
+                    <strong>پشتیبانی</strong>
+                    <small>
+                        ارتباط با تیم SRP
+                    </small>
+                </span>
+
+                <b>
+                    <svg>
+                        <use href="#i-arrow"></use>
+                    </svg>
+                </b>
+
+            </button>
+
+
+            <button class="info-card"
+                    data-open="about">
+
+                <i>
+                    <svg>
+                        <use href="#i-info"></use>
+                    </svg>
+                </i>
+
+                <span>
+                    <strong>درباره SRP</strong>
+                    <small>
+                        آشنایی با Seyed RolePlay
+                    </small>
+                </span>
+
+                <b>
+                    <svg>
+                        <use href="#i-arrow"></use>
+                    </svg>
+                </b>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         RULES
+    ================================================= -->
+
+    <section id="rules"
+             class="page inner-page">
+
+        <button class="back-button"
+                data-back="website">
+
+            <svg>
+                <use href="#i-arrow"></use>
+            </svg>
+
+            بازگشت
+
+        </button>
+
+        <div class="page-head">
+
+            <span>SERVER RULES</span>
+
+            <h1>قوانین سرور</h1>
+
+            <p>
+                قوانین برای حفظ تجربه رول‌پلی سالم
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <div class="content-number">01</div>
+
+            <h2>احترام به بازیکنان</h2>
+
+            <p>
+                توهین، تهدید، مزاحمت و رفتار غیرمحترمانه
+                نسبت به بازیکنان و تیم مدیریت مجاز نیست.
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <div class="content-number">02</div>
+
+            <h2>رول‌پلی واقعی</h2>
+
+            <p>
+                بازیکنان باید نقش خود را حفظ کرده و
+                از رفتارهایی که فضای رول‌پلی را خراب می‌کند
+                خودداری کنند.
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <div class="content-number">03</div>
+
+            <h2>تقلب و نرم‌افزار غیرمجاز</h2>
+
+            <p>
+                استفاده از چیت، هک یا هر ابزار غیرمجاز
+                که باعث برتری ناعادلانه شود ممنوع است.
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <div class="content-number">04</div>
+
+            <h2>قوانین مدیریت</h2>
+
+            <p>
+                تصمیمات تیم مدیریت در چارچوب قوانین سرور
+                برای حفظ نظم و امنیت جامعه SRP اجرا می‌شود.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         SUPPORT
+    ================================================= -->
+
+    <section id="support"
+             class="page inner-page">
+
+        <button class="back-button"
+                data-back="website">
+
+            <svg>
+                <use href="#i-arrow"></use>
+            </svg>
+
+            بازگشت
+
+        </button>
+
+        <div class="page-head">
+
+            <span>SRP SUPPORT</span>
+
+            <h1>پشتیبانی</h1>
+
+            <p>
+                از طریق شبکه‌های رسمی با ما در ارتباط باشید
+            </p>
+
+        </div>
+
+        <div class="social-list">
+
+            <button class="social-card"
+                    data-social="telegram">
+
+                <div class="social-icon telegram">
+                    <svg>
+                        <use href="#i-telegram"></use>
+                    </svg>
+                </div>
+
+                <span>
+                    <strong>تلگرام</strong>
+                    <small>کانال رسمی Seyed RolePlay</small>
+                </span>
+
+                <b>
+                    <svg>
+                        <use href="#i-arrow"></use>
+                    </svg>
+                </b>
+
+            </button>
+
+
+            <button class="social-card"
+                    data-social="whatsapp">
+
+                <div class="social-icon whatsapp">
+                    <svg>
+                        <use href="#i-whatsapp"></use>
+                    </svg>
+                </div>
+
+                <span>
+                    <strong>واتساپ</strong>
+                    <small>ارتباط مستقیم با پشتیبانی</small>
+                </span>
+
+                <b>
+                    <svg>
+                        <use href="#i-arrow"></use>
+                    </svg>
+                </b>
+
+            </button>
+
+
+            <button class="social-card"
+                    data-social="rubika">
+
+                <div class="social-icon rubika">
+                    <svg>
+                        <use href="#i-chat"></use>
+                    </svg>
+                </div>
+
+                <span>
+                    <strong>روبیکا</strong>
+                    <small>صفحه رسمی SRP در روبیکا</small>
+                </span>
+
+                <b>
+                    <svg>
+                        <use href="#i-arrow"></use>
+                    </svg>
+                </b>
+
+            </button>
+
+
+            <button class="social-card"
+                    data-social="bale">
+
+                <div class="social-icon bale">
+                    <svg>
+                        <use href="#i-chat"></use>
+                    </svg>
+                </div>
+
+                <span>
+                    <strong>بله</strong>
+                    <small>ارتباط با تیم Seyed RolePlay</small>
+                </span>
+
+                <b>
+                    <svg>
+                        <use href="#i-arrow"></use>
+                    </svg>
+                </b>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         ABOUT
+    ================================================= -->
+
+    <section id="about"
+             class="page inner-page">
+
+        <button class="back-button"
+                data-back="website">
+
+            <svg>
+                <use href="#i-arrow"></use>
+            </svg>
+
+            بازگشت
+
+        </button>
+
+        <div class="about-hero">
+
+            <img src="assets/logo.png"
+                 alt="SRP">
+
+            <div class="flag-line">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <h1>SEYED ROLEPLAY</h1>
+
+            <p>
+                شهر تو، داستان تو
+            </p>
+
+        </div>
+
+        <div class="content-card">
+
+            <h2>درباره Seyed RolePlay</h2>
+
+            <p>
+                Seyed RolePlay یک پروژه رول‌پلی با تمرکز
+                بر ساخت یک دنیای آنلاین فارسی، پویا و
+                حرفه‌ای برای بازیکنان است.
+            </p>
+
+        </div>
+
+        <div class="about-grid">
+
+            <div>
+                <strong>SRP</strong>
+                <small>برند پروژه</small>
+            </div>
+
+            <div>
+                <strong>RP</strong>
+                <small>سبک بازی</small>
+            </div>
+
+            <div>
+                <strong>1.0</strong>
+                <small>نسخه</small>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         SETTINGS
+    ================================================= -->
+
+    <section id="settings"
+             class="page inner-page">
+
+        <div class="page-head">
+
+            <span>CONTROL CENTER</span>
+
+            <h1>تنظیمات</h1>
+
+            <p>
+                کنترل لانچر Seyed RolePlay
+            </p>
+
+        </div>
+
+
+        <div class="settings">
+
+            <div class="setting">
+
+                <i>
+                    <svg>
+                        <use href="#i-settings"></use>
+                    </svg>
+                </i>
+
+                <span>
+                    <strong>تم برنامه</strong>
+                    <small>
+                        تغییر لحظه‌ای ظاهر برنامه
+                    </small>
+                </span>
+
+                <div class="theme-buttons">
+
+                    <button data-theme="dark">
+                        شب
+                    </button>
+
+                    <button data-theme="light">
+                        روز
+                    </button>
+
+                    <button data-theme="system">
+                        خودکار
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="setting">
+
+                <i>
+                    <svg>
+                        <use href="#i-info"></use>
+                    </svg>
+                </i>
+
+                <span>
+                    <strong>افکت‌ها</strong>
+                    <small>
+                        انیمیشن و Glow
+                    </small>
+                </span>
+
+                <label class="switch">
+
+                    <input id="effects"
+                           type="checkbox"
+                           checked>
+
+                    <span></span>
+
+                </label>
+
+            </div>
+
+
+            <button class="setting setting-button"
+                    data-open="about">
+
+                <i>
+                    <svg>
+                        <use href="#i-info"></use>
+                    </svg>
+                </i>
+
+                <span>
+                    <strong>درباره SRP</strong>
+                    <small>
+                        شهر تو، داستان تو
+                    </small>
+                </span>
+
+                <b>
+                    <svg>
+                        <use href="#i-arrow"></use>
+                    </svg>
+                </b>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         BOTTOM NAV
+    ================================================= -->
+
+    <nav class="bottom-nav">
+
+        <button class="nav active"
+                data-page="home">
+
+            <span>
+                <svg>
+                    <use href="#i-home"></use>
+                </svg>
+            </span>
+
+            <small>خانه</small>
+
+        </button>
+
+
+        <button class="nav"
+                data-page="store">
+
+            <span>
+                <svg>
+                    <use href="#i-cart"></use>
+                </svg>
+            </span>
+
+            <small>فروشگاه</small>
+
+        </button>
+
+
+        <button class="nav"
+                data-page="website">
+
+            <span>
+                <svg>
+                    <use href="#i-globe"></use>
+                </svg>
+            </span>
+
+            <small>وب‌سایت</small>
+
+        </button>
+
+
+        <button class="nav"
+                data-page="settings">
+
+            <span>
+                <svg>
+                    <use href="#i-settings"></use>
+                </svg>
+            </span>
+
+            <small>تنظیمات</small>
+
+        </button>
+
+    </nav>
+
+
+    <!-- TOAST -->
+
+    <div id="toast" class="toast"></div>
+
+</main>
+
+
+<!-- =====================================================
+     SCRIPT
+===================================================== -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
